@@ -1,19 +1,23 @@
 {
     "produto":  "IfPonto",
-    "versao":  "0.6.8.3",
-    "data":  "2026-10-19",
-    "titulo":  "IfPonto 0.6.8.3",
-    "download":  "https://github.com/ifsales/IFPonto/releases/download/v0.6.8.3/IfPonto_Setup_0.6.8.3.exe",
-    "arquivo":  "IfPonto_Setup_0.6.8.3.exe",
-    "sha256":  "f355535b9dd82cd441992d163d5c37a6855b2c3ae161953cac2d1c33a258d3b9",
+    "versao":  "0.6.9.0",
+    "data":  "2026-11-30",
+    "titulo":  "IfPonto 0.6.9.0",
+    "download":  "https://github.com/ifsales/IFPonto/releases/download/v0.6.9.0/IfPonto_Setup_0.6.9.0.exe",
+    "arquivo":  "IfPonto_Setup_0.6.9.0.exe",
+    "sha256":  "a315f85371b631e0691f4f1773b69117bba2d76edb4d65d21f1bc88999deee9c",
     "portable":  {
-                     "arquivo":  "IfPonto_Portable_0.6.8.3.zip",
-                     "download":  "https://github.com/ifsales/IFPonto/releases/download/v0.6.8.3/IfPonto_Portable_0.6.8.3.zip",
-                     "sha256":  "88af322da178ea9c585931be7d952d11851b4e957ed3cba376e54f78df51880a"
+                     "arquivo":  "IfPonto_Portable_0.6.9.0.zip",
+                     "download":  "https://github.com/ifsales/IFPonto/releases/download/v0.6.9.0/IfPonto_Portable_0.6.9.0.zip",
+                     "sha256":  "33612cf8cd334e92ae7f94f944fb4bf477c9fde85ce9306764a6e84cf77bd50d"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Publicação dos fontes no GitHub",
-                      "Ferramentas"
+                      "Agendamento de férias, Gestão da equipe e API de notificações",
+                      "Portal do servidor",
+                      "Gestão da equipe (gestor, RH, administrador)",
+                      "IfPonto Web",
+                      "Segurança",
+                      "Build"
                   ]
 }
